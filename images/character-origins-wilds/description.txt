@@ -1,0 +1,193 @@
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/header.jpg[/img][/center]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/picture-sheet-sheet.jpg[/img][/center]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-w-i-l-d-s-ability-attributes.jpg[/img][/center]
+
+[center][size=4][i][color=#DA8E35]Five Ability Attributes on 1 to 99 that grow with your skills.[/color][/i][/size][/center]
+[list]
+[*][color=#F5C542]🔹[/color] [b]WARDING[/b] - Cooking, Construction. Max Health, less damage taken, sturdier shield.
+[*][color=#F5C542]🔹[/color] [b]INTELLECT[/b] - Magic, Runecrafting, Artisan. Staff and wand damage, XP, rune refunds.
+[*][color=#F5C542]🔹[/color] [b]LUCK[/b] - Fishing, Farming. Crit chance, crit cap and lucky finds.
+[*][color=#F5C542]🔹[/color] [b]DEXTERITY[/b] - Ranged, Agility. Bow, crossbow and dagger damage, cheaper stamina.
+[*][color=#F5C542]🔹[/color] [b]STRENGTH[/b] - Attack, Mining, Woodcutting. Melee damage, carry weight, faster tools.
+[*][color=#6BC46D]📈[/color] [b]Value = the average level of its skills + your marks.[/b] Counted live from the game, never a number you type in
+[*][color=#DA8E35]🔸[/color] Marks come from your [b]kit[/b], your [b]hometown[/b], [b]Virtues[/b], [b]half-feats[/b] and level-ups (40 at most per Ability Attribute)
+[*][color=#DA8E35]🔸[/color] Above 70 every level [b]costs double[/b]: a true 99 is earned
+[/list]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-milestones-and-events.jpg[/img][/center]
+
+[list]
+[*][color=#DA8E35]🔸[/color] Every Ability Attribute has [b]6 milestones[/b]: 25, 40, 55, 70, 85 and 99, each with its own perk
+[*][color=#DA8E35]🔸[/color] [b]Redemption[/b] (Warding 85): a killing blow leaves you on 1 HP and heals you, once every few minutes
+[*][color=#DA8E35]🔸[/color] [b]Rare Drop Table[/b] (Luck 55): any kill can drop a gem or runes
+[*][color=#DA8E35]🔸[/color] [b]Squeal of Fortune[/b] (Luck 85): a random boon at dawn
+[*][color=#DA8E35]🔸[/color] [b]General Graardor's Shove[/b] (Strength 85): every few melee hits stagger your foe (never bosses)
+[*][color=#DA8E35]🔸[/color] Level-up [b]banners[/b], the game's level-up [b]beam[/b] at milestones, [b]fireworks and music at 99[/b], and Max WILDS
+[*][color=#6BC46D]✅ A gear rung and a new title every 10 levels.[/color]
+[/list]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-virtues-and-level-ups.jpg[/img][/center]
+
+[center][size=4][i][color=#DA8E35]Oblivion-style level-ups, Gielinor-style grind.[/color][/i][/size][/center]
+[list]
+[*][color=#DA8E35]🔸[/color] Pete's papers give you [b]15 Virtues[/b] of +2 marks to spread (at most 5 in one Ability Attribute)
+[*][color=#6BC46D]📈[/color] Every [b]100 total levels[/b] a level-up hands you [b]5 more Virtues[/b] of +1 mark
+[*][color=#DA8E35]🔸[/color] Spend them on the WILDS page with [b]- / +[/b], then [b]Confirm[/b]. Unspent ones wait for you
+[*][color=#DA8E35]🔸[/color] [b]Luck[/b] costs 2 Virtues a step, but every Luck level counts [b]1.5x[/b]
+[*][color=#DA8E35]🔸[/color] [b]Tutorial Island Valedictorian[/b] trait: 25 Virtues instead of 15
+[/list]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-gear-needs-and-item-cards.jpg[/img][/center]
+
+[center][size=4][i][color=#DA8E35]Fall of Avalon style: every weapon and armour piece needs an Ability Attribute.[/color][/i][/size][/center]
+[list]
+[*][color=#6BC46D]📈[/color] [b]Need = 10 x (power level - 2)[/b]: Bronze 10 up to Dragon 70. Your kit's [b]Trained[/b] gear needs 10 less
+[*][color=#DA8E35]🔸[/color] Heavy armour needs [b]Strength[/b], medium [b]Dexterity[/b], light [b]Intellect[/b]; weapons by type
+[*][color=#4FA3E0]🎒[/color] Too weak for it? Armour [b]goes back to your bag[/b]. Fall short later and it stays on with [b]Strain[/b]; weapons turn [b]Unwieldy[/b]
+[*][color=#DA8E35]🔸[/color] [b]The game's own item card[/b] shows "Requires Strength 30" with its icon, green when you meet it, red when you don't
+[*][color=#DA8E35]🪓[/color] Tools, jewellery, potions and meals show what they [b]boost[/b] right on the card
+[*][color=#6BC46D]✅ Hand-painted icons: a heart, a wizard hat, a four-leaf clover, a bow and a clenched fist.[/color]
+[/list]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-boosts.jpg[/img][/center]
+
+[list]
+[*][color=#DA8E35]🔸[/color] [b]Jewellery[/b] while worn, [b]potions[/b] and [b]meals[/b] while they last, good [b]pickaxes and hatchets[/b] while held
+[*][color=#DA8E35]🔸[/color] Potions and meals give up to +30, all boosts together up to +40
+[*][color=#6BC46D]📈[/color] Boosts cover up to 20 levels of a gear need
+[*][color=#DA8E35]🔸[/color] Every boost shows on your sheet with a live timer
+[/list]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-30-feats.jpg[/img][/center]
+
+[center][size=4][i][color=#DA8E35]A pick every 50 total levels, 23 at most.[/color][/i][/size][/center]
+[list]
+[*][color=#F5C542]🔹[/color] [b]COMBAT 12[/b] - Gunthor's Wide Swing, Skulled, Guthan's Warspear, Tumeken's Shadow...
+[*][color=#F5C542]🔹[/color] [b]DEFENCE 5[/b] - Doric's Fitting, Isafdar Leafstep, Sir Vyvin's Kiteshield, Elysian Ward...
+[*][color=#F5C542]🔹[/color] [b]SURVIVAL 3[/b] - Death's Office Regular, Burnt Shrimp Connoisseur, Blue Moon Inn Tales.
+[*][color=#F5C542]🔹[/color] [b]SKILLING 4[/b] - Distractions and Diversions, Genie's Lamp, Treasure Trails, Max Cape Dreams.
+[*][color=#F5C542]🔹[/color] [b]MOVEMENT 3[/b] - Gnome Glider Licence, Old-School Home Teleport, Larupia Camouflage.
+[*][color=#F5C542]🔹[/color] [b]MISCHIEF 3[/b] - Fist of Guthix, Karim's Kebab Roulette, Drunken Dwarf Drop-In.
+[*][color=#DA8E35]🔸[/color] [b]Half-feats[/b] also add +5 marks to the Ability Attribute you choose
+[*][color=#DA8E35]🔸[/color] Undo your newest pick before you close the window. [b]Rebirth[/b] refunds every pick
+[/list]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-traits.jpg[/img][/center]
+
+[list]
+[*][color=#DA8E35]🔸[/color] Pick up to [b]2 of 20[/b] Fallout-style traits: a real benefit and a real drawback
+[*][color=#DA8E35]🔸[/color] [b]Blood Rune Dabbler[/b]: 1 cast in 5 is free, but it costs you Health
+[*][color=#DA8E35]🔸[/color] [b]Random Event Magnet[/b]: visitors with gifts... or trouble
+[*][color=#DA8E35]🔸[/color] [b]Draynor Power-Chopper[/b]: swing 20% faster, but 1 log or ore in 5 slips away
+[*][color=#DA8E35]🔸[/color] [b]Bitten in Canifis[/b], [b]Staking Addict[/b] and more shift your Ability Attributes by night, by wins, by mood
+[/list]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-birth-rune-amulets.jpg[/img][/center]
+
+[center][size=4][i][color=#DA8E35]Pete brings your Birth Rune on a leather cord. Wear it and its passive wakes.[/color][/i][/size][/center]
+[list]
+[*][color=#F5C542]🔹[/color] [b]AIR: LIGHT AS A FEATHER[/b] - No fall damage, and you drift down slowly.
+[*][color=#F5C542]🔹[/color] [b]WATER: CALM BEFORE THE STORM[/b] - Thirst drains 30% slower; rain refills your water.
+[*][color=#F5C542]🔹[/color] [b]EARTH: INFINITY STONED[/b] - Crouch to find ores; ore and stone 25% lighter; gems from rocks.
+[*][color=#F5C542]🔹[/color] [b]FIRE: FIRE SPIRIT[/b] - A Fire Spirit lights your way and sets nearby foes on fire.
+[*][color=#F5C542]🔹[/color] [b]ASTRAL: ASTRAL CLONE[/b] - Dodges become Surges that leave a decoy behind (up to 3).
+[*][color=#F5C542]🔹[/color] [b]NATURE: ENTANGLEMENT[/b] - The foe that hits you is rooted for 60 s and poisoned.
+[*][color=#F5C542]🔹[/color] [b]LAW: ELEMENTAL SPIRITS[/b] - Crouch to mark nearby Anima Vents; vents give 25% more runes.
+[*][color=#DA8E35]🔸[/color] The amulet [b]wears down[/b] over about 2 in-game days. [b]Repair[/b] it at the [b]Jeweler's Bench[/b] for 50 of its runes
+[*][color=#E05A47]🆕[/color] Lost it? [b]Craft a new one[/b] at the Jeweler's Bench: 50 runes and an Opal
+[/list]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-meet-postie-pete.jpg[/img][/center]
+
+[list]
+[*][color=#DA8E35]🔸[/color] Every new character meets [b]Postie Pete[/b] a few seconds into the world
+[*][color=#DA8E35]🔸[/color] Answer [b]10 RuneScape dilemmas[/b] (from a pool of 20) and let them pick your kit, or [b]fill the papers out yourself[/b]
+[*][color=#DA8E35]🔸[/color] [b]8 starting kits[/b]: Warrior, Barbarian, Battle-Mage, Ranger, Bounty Hunter, Wizard, Sorcerer, Rogue
+[*][color=#DA8E35]🔸[/color] Choose your [b]hometown[/b], upbringing, [b]faith[/b] (Saradomin, Zamorak, Guthix, Armadyl, Bandos, Seren, Zaros or none) and Birth Rune
+[*][color=#DA8E35]🔸[/color] [b]Portraits[/b]: pick a painted hero face, from Ariane and Sir Owen to Zanik, Vannaka and the Wise Old Man
+[*][color=#DA8E35]🔸[/color] Sign, and Pete hands over your parcel: kit weapon, armour, ammo or runes, rations and your class spells
+[/list]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-your-origin-window.jpg[/img][/center]
+
+[list]
+[*][color=#7983F5]⌨[/color] [b]Shift + O[/b] or the [b]YOUR ORIGIN[/b] button in the pause menu opens it over the game
+[*][color=#DA8E35]🔸[/color] Six tabs: [b]Sheet, Traits, WILDS, Feats, Gear and Log[/b], all live from your save
+[*][color=#DA8E35]🔸[/color] Fill in Pete's papers even with the [b]game closed[/b], in Relic Mod Manager's Your Origin tab
+[*][color=#DA8E35]🔸[/color] [b]More Detail[/b] button for the full maths, a clean view by default
+[*][color=#DA8E35]🔸[/color] Its own soundtrack, [b]Taverley Folk[/b], with the game's music quieted while it is open (mute it any time)
+[*][color=#DA8E35]🔸[/color] Fits any screen, ultrawide included: no scrolling, no clipping
+[/list]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-existing-characters.jpg[/img][/center]
+
+[list]
+[*][color=#4FA3E0]💾[/color] Already playing? A [b]RE-BIRTH THIS CHARACTER[/b] button appears in the pause menu
+[*][color=#DA8E35]🔸[/color] Pete shows up, long overdue with your paperwork. Sorry he's late... just like his ex
+[*][color=#4FA3E0]💾[/color] No free starter gear for old heroes, but Pete still writes your class spells into your book
+[*][color=#DA8E35]🔸[/color] [b]Rebirth[/b] any time later from the sheet (100 Astral Runes, set it in Relic Mod Manager)
+[/list]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-co-op-and-dedicated-servers.jpg[/img][/center]
+
+[list]
+[*][color=#DA8E35]🔸[/color] Each player keeps their own origin, Pete and papers
+[*][color=#4FA3E0]🖥[/color] The server applies your Ability Attributes, traits, Birth Rune and milestone events
+[*][color=#6BC46D]📈[/color] Level-up effects and events are seen by everyone in the world
+[/list]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-works-with-other-relic-mods.jpg[/img][/center]
+
+[list]
+[*][color=#6BC46D]📈[/color] [b]Perks of Ashenfall[/b]: your kit sets your Perks class, so the two never disagree
+[*][color=#DA8E35]🔸[/color] [b]Champion of the Gods[/b]: your god's shrine trades 25% cheaper and its trials give an extra God Pouch
+[*][color=#7983F5]⚙[/color] Every setting lives in [b]Relic Mod Manager[/b]: gear needs, gear lock, item card icons, events, banners, Rebirth cost and more
+[/list]
+
+[list]
+[*]🔗 [url=https://www.nexusmods.com/runescapedragonwilds/mods/852][b][color=#F5C542]PERKS OF ASHENFALL[/color][/b][/url] - Optional - your kit sets your Perks class
+[*]🔗 [url=https://www.nexusmods.com/runescapedragonwilds/mods/741][b][color=#F5C542]CHAMPION OF THE GODS[/color][/b][/url] - Optional - cheaper shrines, extra God Pouches
+[/list]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-controls.jpg[/img][/center]
+
+[list]
+[*][color=#7983F5]⌨[/color] [b][color=#F5C542]SHIFT + O[/color][/b] - Your Origin over the game
+[*][color=#7983F5]⌨[/color] [b][color=#F5C542]E[/color][/b] - Talk to Postie Pete (the game's own prompt)
+[*][color=#7983F5]⌨[/color] [b][color=#F5C542]W / S + SPACE[/color][/b] - Answer Pete's questions
+[*][color=#7983F5]⌨[/color] [b][color=#F5C542]SHIFT + F7[/color][/b] - Relic Mod Manager
+[/list]
+[center][i]Change the keys in Relic Mod Manager > Character Origins > Settings.[/i][/center]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-requirements.jpg[/img][/center]
+
+[list]
+[*][color=#F5C542]🔹[/color] [b]UE4SS 4.0 (LATEST VERSION)[/b] - Runs the mod.
+[*][color=#F5C542]🔹[/color] [b]RELIC MOD MANAGER[/b] - Settings and Your Origin. 0.17 or newer recommended.
+[*][color=#F5C542]🔹[/color] [b]RUNESCHEMA[/b] - Birth Rune amulets, their recipes and icons.
+[/list]
+
+[list]
+[*]🔗 [url=https://www.nexusmods.com/runescapedragonwilds/mods/935][b][color=#F5C542]UE4SS 4.0 LATEST VERSION[/color][/b][/url] - Required - Steam or Xbox Game Pass
+[*]🔗 [url=https://www.nexusmods.com/runescapedragonwilds/mods/916][b][color=#F5C542]RELIC MOD MANAGER[/color][/b][/url] - Required - 0.17 or newer for Your Origin over the game
+[*]🔗 [url=https://www.nexusmods.com/runescapedragonwilds/mods/570][b][color=#F5C542]RUNESCHEMA[/color][/b][/url] - Required - new items, recipes and quests
+[/list]
+
+[center][img]https://raw.githubusercontent.com/relichunter4life/Dragonwilds-MO2/main/images/character-origins-wilds/topic-install.jpg[/img][/center]
+
+[list]
+[*][color=#F5C542][b]1.[/b][/color] Back up your saves
+[*][color=#F5C542][b]2.[/b][/color] Install [b]UE4SS 4.0[/b], [b]Relic Mod Manager[/b] and [b]RuneSchema[/b] first
+[*][color=#F5C542][b]3.[/b][/color] Drop the zip on [b]Relic Mod Manager[/b]'s Install Mods box
+[*][color=#F5C542][b]4.[/b][/color] By hand: copy [b]CharacterOrigins[/b] into [font=Courier New][color=#F5C542]ue4ss\Mods[/color][/font], copy [b]RuneSchema\mods\CharacterOrigins[/b] into [font=Courier New][color=#F5C542]ue4ss\Mods\RuneSchema\mods[/color][/font] and add [b]CharacterOrigins : 1[/b] to runeschema.txt
+[*][color=#F5C542][b]5.[/b][/color] Playing on a server? Install it on the server too
+[*][color=#F5C542][b]6.[/b][/color] Make a new character and meet [b]Postie Pete[/b]!
+[*][color=#6BC46D]✅ Updating: keep origins.txt and backstories. Older heroes get new papers from Pete once.[/color]
+[/list]
+
+[list]
+[*]💬 [url=https://discord.gg/BumVNYDUec][b][color=#F5C542]RELIC MODS | DRAGONWILDS COMMUNITY[/color][/b][/url] - JOIN THE COMMUNITY DISCORD SERVER
+[*]💬 [url=https://discord.gg/BumVNYDUec][b][color=#F5C542]STILL STUCK? COME SAY HI[/color][/b][/url] - ASK US IN THE RELIC MODS DISCORD
+[/list]
